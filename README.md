@@ -30,7 +30,7 @@ I build the tools my teams and I actually use. When a workflow is manual, repeti
 
 ### Technology Arc
 
-Mainframe transactional switches → .NET enterprise consulting → platform startups → cloud-native IaC at scale → AI-driven development tooling. The stack changed every era. The pattern didn't: understand the problem, build the system, make it repeatable.
+Mainframe transactional switches → .NET enterprise consulting → platform startups → cloud-native IaC at scale → AI-driven development tooling. The stack changed every era but the pattern is the same: understand the problem, build the system, make it repeatable.
 
 `Python` · `TypeScript` · `C#` · `CloudFormation` · `CDK` · `Bedrock` · `Lambda` · `MCP` · `Docker` · `Ansible` · `Azure` · `AzureOpenAI` · `Bicep`
 
